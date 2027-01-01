@@ -1,0 +1,17 @@
+{
+  "name": "discord-favorites-page",
+  "version": "0.7.0",
+  "private": true,
+  "description": "A theme-aware Discord favorites page for BetterDiscord",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/darkocejkov/discord-favorites-page.git"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check LocalFavorites.plugin.js && npm test"
+  },
+  "devDependencies": {
+    "jsdom": "^27.2.0"
+  }
+}
