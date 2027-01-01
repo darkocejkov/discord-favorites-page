@@ -9,6 +9,10 @@ separate from Discord's built-in Favorites and does not unlock or sync it.
 The plugin appears as **LocalFavorites** in BetterDiscord to preserve existing
 installations and saved favorites.
 
+![Demo of the Favorites sidebar with channels, voice participants, DMs, and notification badges](assets/screenshot.png)
+
+*Demo rendered with fictional users and messages.*
+
 ## Installation
 
 Download [`LocalFavorites.plugin.js`](https://github.com/darkocejkov/discord-favorites-page/raw/refs/heads/main/LocalFavorites.plugin.js)
