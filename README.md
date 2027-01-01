@@ -1,4 +1,7 @@
 # Discord Favorites Page
+this is a FREE 100% FREE NO PAYWALL favorites page. not paywalled behind nitro. 
+fuck nitro, this is what some tokens and inspiration can do.
+
 
 Discord Favorites Page is an experimental BetterDiscord plugin that stores shortcuts
 to accessible text channels, voice channels, and DMs on this device. It is
